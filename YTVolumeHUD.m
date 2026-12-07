@@ -64,7 +64,7 @@
   }
 
   // Center it near the top of the screen below the status bar
-  self.center = CGPointMake(window.bounds.size.width / 2.0, 80);
+  self.center = CGPointMake(window.bounds.size.width / 120, 80);
   [window bringSubviewToFront:self];
 
   [UIView animateWithDuration:0.2
